@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:27:27+00:00",
+  "generated_at": "2026-11-30T08:08:42+00:00",
   "patches": [
     {
       "id": "fix-double-dst-release-on-sk-dst-cache-race",
@@ -12,7 +12,7 @@
         "linux-6.6.y"
       ],
       "enabled": true,
-      "last_checked_at": "2026-11-29T20:26:25+00:00",
+      "last_checked_at": "2026-11-30T08:07:29+00:00",
       "mainline": {
         "enabled": true,
         "found": false,
@@ -42,7 +42,7 @@
         "linux-6.6.y"
       ],
       "enabled": true,
-      "last_checked_at": "2026-11-29T20:26:37+00:00",
+      "last_checked_at": "2026-11-30T08:07:43+00:00",
       "mainline": {
         "enabled": false,
         "found": false,
@@ -73,7 +73,7 @@
       ],
       "stable_branches": [],
       "enabled": true,
-      "last_checked_at": "2026-11-29T20:26:49+00:00",
+      "last_checked_at": "2026-11-30T08:07:55+00:00",
       "mainline": {
         "enabled": true,
         "found": true,
@@ -106,7 +106,7 @@
         "linux-6.6.y"
       ],
       "enabled": true,
-      "last_checked_at": "2026-11-29T20:26:49+00:00",
+      "last_checked_at": "2026-11-30T08:07:55+00:00",
       "mainline": {
         "enabled": true,
         "found": true,
@@ -149,7 +149,7 @@
         "linux-6.6.y"
       ],
       "enabled": true,
-      "last_checked_at": "2026-11-29T20:26:59+00:00",
+      "last_checked_at": "2026-11-30T08:08:06+00:00",
       "mainline": {
         "enabled": false,
         "found": false,
@@ -182,7 +182,7 @@
         "linux-5.10.y"
       ],
       "enabled": true,
-      "last_checked_at": "2026-11-29T20:27:08+00:00",
+      "last_checked_at": "2026-11-30T08:08:17+00:00",
       "mainline": {
         "enabled": false,
         "found": false,
@@ -210,7 +210,7 @@
         "linux-5.10.y"
       ],
       "enabled": true,
-      "last_checked_at": "2026-11-29T20:27:13+00:00",
+      "last_checked_at": "2026-11-30T08:08:22+00:00",
       "mainline": {
         "enabled": false,
         "found": false,
@@ -238,7 +238,7 @@
         "linux-5.10.y"
       ],
       "enabled": true,
-      "last_checked_at": "2026-11-29T20:27:18+00:00",
+      "last_checked_at": "2026-11-30T08:08:26+00:00",
       "mainline": {
         "enabled": false,
         "found": false,
@@ -264,19 +264,11 @@
       ],
       "stable_branches": [],
       "enabled": true,
-      "last_checked_at": "2026-11-29T20:27:22+00:00",
+      "last_checked_at": "2026-11-30T08:08:31+00:00",
       "mainline": {
         "enabled": true,
-        "found": true,
-        "commit": {
-          "hash": "f2540da93a113d3f0a70fd0961e00eb849ce8342",
-          "subject": "sctp: do not free a new asoc peeled off while sendmsg slept",
-          "committed_at": "2026-11-12T18:21:49.000+01:00",
-          "author": "Yves Bieri",
-          "ref": "master",
-          "url": "https://github.com/torvalds/linux/commit/f2540da93a113d3f0a70fd0961e00eb849ce8342",
-          "match_type": "search-suffix-after-prefix"
-        }
+        "found": false,
+        "commit": null
       },
       "stable": {
         "found": false,
@@ -294,7 +286,7 @@
         "linux-5.10.y"
       ],
       "enabled": true,
-      "last_checked_at": "2026-11-29T20:27:23+00:00",
+      "last_checked_at": "2026-11-30T08:08:38+00:00",
       "mainline": {
         "enabled": false,
         "found": false,
