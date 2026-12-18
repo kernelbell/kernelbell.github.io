@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T05:12:23+00:00",
+  "generated_at": "2026-12-18T12:36:08+00:00",
   "patches": [
     {
       "id": "fix-double-dst-release-on-sk-dst-cache-race",
@@ -12,7 +12,7 @@
         "linux-6.6.y"
       ],
       "enabled": true,
-      "last_checked_at": "2026-12-18T05:11:38+00:00",
+      "last_checked_at": "2026-12-18T12:34:19+00:00",
       "mainline": {
         "enabled": true,
         "found": false,
@@ -42,7 +42,7 @@
         "linux-6.6.y"
       ],
       "enabled": true,
-      "last_checked_at": "2026-12-18T05:11:47+00:00",
+      "last_checked_at": "2026-12-18T12:34:39+00:00",
       "mainline": {
         "enabled": false,
         "found": false,
@@ -73,7 +73,7 @@
       ],
       "stable_branches": [],
       "enabled": true,
-      "last_checked_at": "2026-12-18T05:11:56+00:00",
+      "last_checked_at": "2026-12-18T12:34:58+00:00",
       "mainline": {
         "enabled": true,
         "found": true,
@@ -106,7 +106,7 @@
         "linux-6.6.y"
       ],
       "enabled": true,
-      "last_checked_at": "2026-12-18T05:11:57+00:00",
+      "last_checked_at": "2026-12-18T12:34:59+00:00",
       "mainline": {
         "enabled": true,
         "found": true,
@@ -149,7 +149,7 @@
         "linux-6.6.y"
       ],
       "enabled": true,
-      "last_checked_at": "2026-12-18T05:12:04+00:00",
+      "last_checked_at": "2026-12-18T12:35:16+00:00",
       "mainline": {
         "enabled": false,
         "found": false,
@@ -182,7 +182,7 @@
         "linux-5.10.y"
       ],
       "enabled": true,
-      "last_checked_at": "2026-12-18T05:12:12+00:00",
+      "last_checked_at": "2026-12-18T12:35:34+00:00",
       "mainline": {
         "enabled": false,
         "found": false,
@@ -198,9 +198,7 @@
           }
         ]
       },
-      "errors": [
-        "stable linux-5.10.y check failed: GitHub API failed for https://api.github.com/repos/gregkh/linux/commits?sha=linux-5.10.y&per_page=100&page=3: HTTP 503 {\"message\": \"No server is currently available to service your request. Sorry about that. Please try resubmitting your request and contact us if the problem persists.\"}\r\n"
-      ]
+      "errors": []
     },
     {
       "id": "track-register-operations",
@@ -212,7 +210,7 @@
         "linux-5.10.y"
       ],
       "enabled": true,
-      "last_checked_at": "2026-12-18T05:12:13+00:00",
+      "last_checked_at": "2026-12-18T12:35:42+00:00",
       "mainline": {
         "enabled": false,
         "found": false,
@@ -228,9 +226,7 @@
           }
         ]
       },
-      "errors": [
-        "stable linux-5.10.y check failed: GitHub API failed for https://api.github.com/repos/gregkh/linux/commits?sha=linux-5.10.y&per_page=100&page=9: HTTP 503 {\"message\": \"No server is currently available to service your request. Sorry about that. Please try resubmitting your request and contact us if the problem persists.\"}\r\n"
-      ]
+      "errors": []
     },
     {
       "id": "avoid-retpoline-overhead-for-some-ct-expression-calls",
@@ -242,7 +238,7 @@
         "linux-5.10.y"
       ],
       "enabled": true,
-      "last_checked_at": "2026-12-18T05:12:16+00:00",
+      "last_checked_at": "2026-12-18T12:35:50+00:00",
       "mainline": {
         "enabled": false,
         "found": false,
@@ -268,7 +264,7 @@
       ],
       "stable_branches": [],
       "enabled": true,
-      "last_checked_at": "2026-12-18T05:12:19+00:00",
+      "last_checked_at": "2026-12-18T12:35:59+00:00",
       "mainline": {
         "enabled": true,
         "found": true,
@@ -298,7 +294,7 @@
         "linux-5.10.y"
       ],
       "enabled": true,
-      "last_checked_at": "2026-12-18T05:12:19+00:00",
+      "last_checked_at": "2026-12-18T12:35:59+00:00",
       "mainline": {
         "enabled": false,
         "found": false,
