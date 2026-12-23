@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:39:02+00:00",
+  "generated_at": "2026-12-23T22:52:38+00:00",
   "patches": [
     {
       "id": "fix-double-dst-release-on-sk-dst-cache-race",
@@ -12,7 +12,7 @@
         "linux-6.6.y"
       ],
       "enabled": true,
-      "last_checked_at": "2026-12-23T13:38:07+00:00",
+      "last_checked_at": "2026-12-23T22:51:45+00:00",
       "mainline": {
         "enabled": true,
         "found": false,
@@ -42,7 +42,7 @@
         "linux-6.6.y"
       ],
       "enabled": true,
-      "last_checked_at": "2026-12-23T13:38:18+00:00",
+      "last_checked_at": "2026-12-23T22:51:55+00:00",
       "mainline": {
         "enabled": false,
         "found": false,
@@ -73,7 +73,7 @@
       ],
       "stable_branches": [],
       "enabled": true,
-      "last_checked_at": "2026-12-23T13:38:29+00:00",
+      "last_checked_at": "2026-12-23T22:52:05+00:00",
       "mainline": {
         "enabled": true,
         "found": true,
@@ -106,7 +106,7 @@
         "linux-6.6.y"
       ],
       "enabled": true,
-      "last_checked_at": "2026-12-23T13:38:29+00:00",
+      "last_checked_at": "2026-12-23T22:52:06+00:00",
       "mainline": {
         "enabled": true,
         "found": true,
@@ -149,7 +149,7 @@
         "linux-6.6.y"
       ],
       "enabled": true,
-      "last_checked_at": "2026-12-23T13:38:37+00:00",
+      "last_checked_at": "2026-12-23T22:52:15+00:00",
       "mainline": {
         "enabled": false,
         "found": false,
@@ -182,7 +182,7 @@
         "linux-5.10.y"
       ],
       "enabled": true,
-      "last_checked_at": "2026-12-23T13:38:45+00:00",
+      "last_checked_at": "2026-12-23T22:52:23+00:00",
       "mainline": {
         "enabled": false,
         "found": false,
@@ -210,7 +210,7 @@
         "linux-5.10.y"
       ],
       "enabled": true,
-      "last_checked_at": "2026-12-23T13:38:49+00:00",
+      "last_checked_at": "2026-12-23T22:52:27+00:00",
       "mainline": {
         "enabled": false,
         "found": false,
@@ -238,7 +238,7 @@
         "linux-5.10.y"
       ],
       "enabled": true,
-      "last_checked_at": "2026-12-23T13:38:54+00:00",
+      "last_checked_at": "2026-12-23T22:52:30+00:00",
       "mainline": {
         "enabled": false,
         "found": false,
@@ -264,7 +264,7 @@
       ],
       "stable_branches": [],
       "enabled": true,
-      "last_checked_at": "2026-12-23T13:38:58+00:00",
+      "last_checked_at": "2026-12-23T22:52:34+00:00",
       "mainline": {
         "enabled": true,
         "found": true,
@@ -294,7 +294,7 @@
         "linux-5.10.y"
       ],
       "enabled": true,
-      "last_checked_at": "2026-12-23T13:38:58+00:00",
+      "last_checked_at": "2026-12-23T22:52:35+00:00",
       "mainline": {
         "enabled": false,
         "found": false,
